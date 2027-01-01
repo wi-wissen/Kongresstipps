@@ -76,16 +76,19 @@ def seite(datei, titel, koerper, k="", beschreibung=""):
 </html>
 """)
 
+ENGLISCH = '<svg class="flagge" viewBox="0 0 60 36" role="img" aria-label="auf Englisch"><title>auf Englisch</title><path fill="#012169" d="M0 0h60v36H0z"/><path stroke="#fff" stroke-width="7" d="M0 0l60 36M60 0L0 36"/><path stroke="#c8102e" stroke-width="3" d="M0 0l60 36M60 0L0 36"/><path stroke="#fff" stroke-width="12" d="M30 0v36M0 18h60"/><path stroke="#c8102e" stroke-width="7" d="M30 0v36M0 18h60"/></svg>'
 def stufe(v):
-    return f'<span class="stufe"><i>{"".join("<b></b>" if i < v["stufe"] else "<s></s>" for i in range(3))}</i>{STUFE[v["stufe"]]}</span>' if v["stufe"] else ""
+    if not v["stufe"]: return ""
+    name = f"Stufe {v['stufe']} von 3: {STUFE[v['stufe']]}"
+    return f'<span class="stufe" role="img" aria-label="{name}" title="{name}">{"".join("<b></b>" if i < v["stufe"] else "<s></s>" for i in range(3))}</span>'
 
 def zeile(v, mit_kongress=False):
-    merk = "".join(f'<strong>{MERK[b["art"]]}</strong>' for b in v.get("box") or [] if b["art"] in MERK)
+    merk = (f"<span>{KON[v['k']][0]}</span>" if mit_kongress else "") + "".join(f'<strong>{MERK[b["art"]]}</strong>' for b in v.get("box") or [] if b["art"] in MERK)
     such = " ".join([v["titel"], v["untertitel"], v["text"], v["thema"] or "", *v["personen"]]).lower()
     return f"""<li data-thema="{v['thema'] or ''}" data-stufe="{v['stufe'] or ''}" data-kongress="{v['k']}" data-such="{e(such)}"><a href="{v['slug']}">
-<img loading="lazy" src="img/klein/{v['slug']}.jpg" alt="" width="200" height="113">
-<div><h3>{e(v['titel'])}</h3><p>{e(v['text'])}</p></div>
-<div class="merk">{merk}{stufe(v)}<span>{v['min']} Minuten</span><span>{SPR[v['sprache']]}{', auch Deutsch' if v['sprache'] != 'deu' and 'deu' in v['tonspuren'] else ''}</span>{f"<span>{v['thema']}</span>" if v['thema'] else ""}{f"<span>{KON[v['k']][0]}</span>" if mit_kongress else ""}</div></a></li>"""
+<span class="bild"><img loading="lazy" src="img/klein/{v['slug']}.jpg" alt="" width="240" height="135"><span>{v['min']} Min.</span></span>
+<div class="titel"><h3>{e(v['titel'])}{"&nbsp;" + ENGLISCH if v['sprache'] == 'eng' else ""}</h3>{stufe(v)}</div>
+<p>{e(v['text'])}{f'<span class="merk">{merk}</span>' if merk else ""}</p></a></li>"""
 
 def chips(g, name, werte, liste):
     zahl = {w: sum(1 for v in liste if str(v["k"] if g == "kongress" else v[g] or "") == str(w)) for w, _ in werte}
@@ -132,7 +135,7 @@ seite("index.html", NAME, f"""<section class="band hero"><div class="intro"><h1>
 
 for k, (n, m, j) in KON.items():
     L = [v for v in V if v["k"] == k]
-    seite(f"{k}.html", f"{n}: {m}", f"""<section class="band kopf"><img class="kopflogo" src="logos/{k}.svg" alt="{n}"><div><h1>{m}</h1><p>{n}, Hamburg, 27. bis 30. Dezember {j}</p></div></section>
+    seite(f"{k}.html", f"{n}: {m}", f"""<section class="band kopf"><a class="kopflogo" href="https://media.ccc.de/c/{k}"><img src="logos/{k}.svg" alt="{n} auf media.ccc.de"></a><div><h1><a href="https://media.ccc.de/c/{k}">{m}</a></h1><p>{n}, Hamburg, 27. bis 30. Dezember {j}</p><p><a href="https://media.ccc.de/c/{k}">Alle Vorträge auf media.ccc.de</a></p></div></section>
 <section class="band ohne">{liste(L)}</section>""", k)
 
 seite("alle.html", "Alle Videos", f'<section class="band"><h1>Alle Videos</h1>{liste(V, True)}</section>')
