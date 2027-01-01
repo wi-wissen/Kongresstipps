@@ -1,0 +1,638 @@
+{
+ "40c3-4034-ooops-they-did-it-again": {
+  "title": "Ooops they did it again",
+  "subtitle": "",
+  "persons": [
+   "Martha Root"
+  ],
+  "seconds": 2208,
+  "language": "eng",
+  "date": "2026-12-30",
+  "audio_languages": [
+   "deu",
+   "eng",
+   "por"
+  ],
+  "has_subtitles": false
+ },
+ "40c3-3278-zwei-beine-viel-hype-humanoide-roboter-zwischen-fuballplatz-und-fabrikhalle": {
+  "title": "Zwei Beine, viel Hype",
+  "subtitle": "Humanoide Roboter zwischen Fußballplatz und Fabrikhalle",
+  "persons": [
+   "Florian Vahl",
+   "Jan Gutsche"
+  ],
+  "seconds": 2223,
+  "language": "deu",
+  "date": "2026-12-27",
+  "audio_languages": [
+   "deu",
+   "eng"
+  ],
+  "has_subtitles": true
+ },
+ "40c3-3560-responsible-hacking-vom-unfreiwilligen-kanzlei-backup-zum-responsible-disclosure": {
+  "title": "Responsible Hacking?",
+  "subtitle": "Vom unfreiwilligen Kanzlei-Backup zum Responsible Disclosure!",
+  "persons": [
+   "Florian Policnik",
+   "kantorkel",
+   "Peter Neubauer"
+  ],
+  "seconds": 2202,
+  "language": "deu",
+  "date": "2026-12-27",
+  "audio_languages": [
+   "deu",
+   "eng",
+   "fra"
+  ],
+  "has_subtitles": true
+ },
+ "40c3-3107-we-built-a-wheelchair-out-of-scraps-and-spite": {
+  "title": "We Built a Wheelchair out of Scraps and Spite",
+  "subtitle": "",
+  "persons": [
+   "vox",
+   "Ammoth",
+   "lxlxth"
+  ],
+  "seconds": 2421,
+  "language": "eng",
+  "date": "2026-12-28",
+  "audio_languages": [
+   "deu",
+   "eng",
+   "fra"
+  ],
+  "has_subtitles": true
+ },
+ "40c3-3529-bikesharing-selber-hacken-der-esel-lauft": {
+  "title": "Bikesharing selber hacken: Der Esel läuft",
+  "subtitle": "",
+  "persons": [
+   "Gero Gerke",
+   "Lukas Liesenberg"
+  ],
+  "seconds": 2427,
+  "language": "deu",
+  "date": "2026-12-27",
+  "audio_languages": [
+   "deu",
+   "eng",
+   "spa"
+  ],
+  "has_subtitles": true
+ },
+ "40c3-3830-ausweis-bitte": {
+  "title": "Ausweis bitte!",
+  "subtitle": "",
+  "persons": [
+   "Martin Tschirsich"
+  ],
+  "seconds": 2349,
+  "language": "deu",
+  "date": "2026-12-27",
+  "audio_languages": [
+   "deu",
+   "eng",
+   "por"
+  ],
+  "has_subtitles": true
+ },
+ "40c3-3391-blind-date-mit-dem-texteditor": {
+  "title": "Blind Date mit dem Texteditor",
+  "subtitle": "",
+  "persons": [
+   "Florian",
+   "Fabian"
+  ],
+  "seconds": 2243,
+  "language": "deu",
+  "date": "2026-12-27",
+  "audio_languages": [
+   "deu",
+   "eng"
+  ],
+  "has_subtitles": false
+ },
+ "40c3-2607-an-open-book-the-security-of-the-amazon-kindle": {
+  "title": "An Open Book: The Security of the Amazon Kindle",
+  "subtitle": "",
+  "persons": [
+   "Hackerdude",
+   "Ella (scam.net)"
+  ],
+  "seconds": 2333,
+  "language": "eng",
+  "date": "2026-12-28",
+  "audio_languages": [
+   "deu",
+   "eng",
+   "pol"
+  ],
+  "has_subtitles": true
+ },
+ "40c3-3306-der-roller-der-uns-versprochen-wurde": {
+  "title": "Der Roller, der uns versprochen wurde",
+  "subtitle": "",
+  "persons": [
+   "Teal Starsong",
+   "Zanooda"
+  ],
+  "seconds": 2474,
+  "language": "deu",
+  "date": "2026-12-28",
+  "audio_languages": [
+   "deu",
+   "eng",
+   "por"
+  ],
+  "has_subtitles": false
+ },
+ "40c3-3381-key-knowledge-for-model-citizens-lockpicking": {
+  "title": "Key Knowledge for Model Citizens (Lockpicking)",
+  "subtitle": "",
+  "persons": [
+   "Cameron",
+   "mh",
+   "Ray"
+  ],
+  "seconds": 2392,
+  "language": "eng",
+  "date": "2026-12-27",
+  "audio_languages": [
+   "deu",
+   "eng",
+   "pol"
+  ],
+  "has_subtitles": true
+ },
+ "40c3-3374-privacy-for-sale": {
+  "title": "Privacy for Sale",
+  "subtitle": "",
+  "persons": [
+   "Pascal Schärli"
+  ],
+  "seconds": 2405,
+  "language": "eng",
+  "date": "2026-12-28",
+  "audio_languages": [
+   "deu",
+   "eng",
+   "lav"
+  ],
+  "has_subtitles": false
+ },
+ "40c3-2897-netflix-on-the-autobahn": {
+  "title": "Netflix on the Autobahn",
+  "subtitle": "",
+  "persons": [
+   "David Wischnjak",
+   "Caroline Berger"
+  ],
+  "seconds": 2351,
+  "language": "deu",
+  "date": "2026-12-29",
+  "audio_languages": [
+   "deu",
+   "eng"
+  ],
+  "has_subtitles": true
+ },
+ "40c3-3674-kleines-budget-groes-kino-praxis-hacks-fur-unabhangige-kinos": {
+  "title": "Kleines Budget, großes Kino: Praxis-Hacks für unabhängige Kinos",
+  "subtitle": "",
+  "persons": [
+   "Phil",
+   "Lorenz"
+  ],
+  "seconds": 2519,
+  "language": "deu",
+  "date": "2026-12-30",
+  "audio_languages": [
+   "deu",
+   "eng",
+   "spa"
+  ],
+  "has_subtitles": false
+ },
+ "40c3-3163-es-liegt-was-in-der-luft-zu-den-datenspuren-smarter-rauchmelder": {
+  "title": "Es liegt was in der Luft",
+  "subtitle": "Zu den Datenspuren smarter Rauchmelder",
+  "persons": [
+   "Karola",
+   "Albrecht"
+  ],
+  "seconds": 2301,
+  "language": "deu",
+  "date": "2026-12-29",
+  "audio_languages": [
+   "deu",
+   "eng",
+   "fra"
+  ],
+  "has_subtitles": true
+ },
+ "40c3-2678-russische-drohnen-zerlegen-fur-anfanger": {
+  "title": "Russische Drohnen zerlegen für Anfänger",
+  "subtitle": "",
+  "persons": [
+   "Enno Lenze"
+  ],
+  "seconds": 3496,
+  "language": "deu",
+  "date": "2026-12-29",
+  "audio_languages": [
+   "deu",
+   "eng",
+   "pol"
+  ],
+  "has_subtitles": false
+ },
+ "40c3-3918-dein-auto-dein-recht-auf-reparatur-und-privatsphare": {
+  "title": "Dein Auto - Dein Recht auf Reparatur (…und Privatsphäre)",
+  "subtitle": "",
+  "persons": [
+   "Steini"
+  ],
+  "seconds": 2377,
+  "language": "deu",
+  "date": "2026-12-29",
+  "audio_languages": [
+   "deu",
+   "eng",
+   "fra"
+  ],
+  "has_subtitles": true
+ },
+ "40c3-3662-hack-the-flush-warum-wir-unser-sanitarsystem-neu-programmieren-mussen": {
+  "title": "Hack the Flush – warum wir unser Sanitärsystem neu programmieren müssen",
+  "subtitle": "",
+  "persons": [
+   "ari",
+   "anna"
+  ],
+  "seconds": 2217,
+  "language": "deu",
+  "date": "2026-12-29",
+  "audio_languages": [
+   "deu",
+   "eng",
+   "fra"
+  ],
+  "has_subtitles": true
+ },
+ "39c3-what-makes-bike-sharing-work-insights-from-43-million-kilometers-of-european-cycling-data": {
+  "title": "What Makes Bike-Sharing Work?",
+  "subtitle": "Insights from 43 Million Kilometers of European Cycling Data",
+  "persons": [
+   "Martin Lellep",
+   "Georg Balke",
+   "Felix Waldner"
+  ],
+  "seconds": 2423,
+  "language": "eng",
+  "date": "2025-12-29",
+  "audio_languages": [
+   "deu",
+   "eng",
+   "pol"
+  ],
+  "has_subtitles": true
+ },
+ "39c3-verlorene-domains-offene-turen-was-alte-behordendomains-verraten": {
+  "title": "Verlorene Domains, offene Türen",
+  "subtitle": "Was alte Behördendomains verraten",
+  "persons": [
+   "Tim Philipp Schäfers (TPS)"
+  ],
+  "seconds": 2402,
+  "language": "deu",
+  "date": "2025-12-28",
+  "audio_languages": [
+   "deu",
+   "eng",
+   "fra"
+  ],
+  "has_subtitles": true
+ },
+ "39c3-watch-your-kids-inside-a-children-s-smartwatch": {
+  "title": "Watch Your Kids: Inside a Children's Smartwatch",
+  "subtitle": "",
+  "persons": [
+   "Nils Rollshausen"
+  ],
+  "seconds": 2204,
+  "language": "eng",
+  "date": "2025-12-29",
+  "audio_languages": [
+   "deu",
+   "eng",
+   "fra"
+  ],
+  "has_subtitles": true
+ },
+ "39c3-all-my-deutschlandtickets-gone-fraud-at-an-industrial-scale": {
+  "title": "All my Deutschlandtickets gone: Fraud at an industrial scale",
+  "subtitle": "",
+  "persons": [
+   "Q Misell",
+   "551724 / maya boeckh"
+  ],
+  "seconds": 3610,
+  "language": "eng",
+  "date": "2025-12-27",
+  "audio_languages": [
+   "deu",
+   "eng",
+   "fra"
+  ],
+  "has_subtitles": true
+ },
+ "39c3-set-top-box-hacking-freeing-the-freebox": {
+  "title": "Set-top box Hacking: freeing the 'Freebox'",
+  "subtitle": "",
+  "persons": [
+   "Frédéric Hoguin"
+  ],
+  "seconds": 3103,
+  "language": "eng",
+  "date": "2025-12-29",
+  "audio_languages": [
+   "deu",
+   "eng",
+   "fra"
+  ],
+  "has_subtitles": true
+ },
+ "39c3-teckids-eine-verstehbare-digitale-welt": {
+  "title": "Teckids – eine verstehbare (digitale) Welt",
+  "subtitle": "",
+  "persons": [
+   "Keno",
+   "Darius Auding"
+  ],
+  "seconds": 1793,
+  "language": "deu",
+  "date": "2025-12-29",
+  "audio_languages": [
+   "deu",
+   "eng",
+   "por"
+  ],
+  "has_subtitles": true
+ },
+ "39c3-verschlusselung-brechen-durch-physischen-zugriff-smartphone-beschlagnahme-durch-polizei": {
+  "title": "Verschlüsselung brechen durch physischen Zugriff - Smartphone Beschlagnahme durch Polizei",
+  "subtitle": "",
+  "persons": [
+   "Davy Wang",
+   "Viktor Schlüter"
+  ],
+  "seconds": 2296,
+  "language": "deu",
+  "date": "2025-12-30",
+  "audio_languages": [
+   "deu",
+   "eng"
+  ],
+  "has_subtitles": true
+ },
+ "39c3-digitale-inklusion-wie-wir-digitale-barrierefreiheit-fur-alle-erreichen-konnen": {
+  "title": "Digitale Inklusion: Wie wir digitale Barrierefreiheit für alle erreichen können",
+  "subtitle": "",
+  "persons": [
+   "Jakob Sponholz",
+   "Kathrin Klapper",
+   "Lena Christina Müller"
+  ],
+  "seconds": 3556,
+  "language": "deu",
+  "date": "2025-12-28",
+  "audio_languages": [
+   "deu",
+   "eng"
+  ],
+  "has_subtitles": true
+ },
+ "39c3-von-wegen-eisblumen-wie-man-mit-code-satelliten-und-schiffsexpeditionen-die-bunte-welt-des-arktischen-phytoplanktons-sichtbar-macht": {
+  "title": "Von wegen Eisblumen! Wie man mit Code, Satelliten und Schiffsexpeditionen die bunte Welt des arktischen Phytoplanktons sichtbar macht",
+  "subtitle": "",
+  "persons": [
+   "Moritz Zeising (er/he)"
+  ],
+  "seconds": 2251,
+  "language": "deu",
+  "date": "2025-12-29",
+  "audio_languages": [
+   "deu",
+   "eng"
+  ],
+  "has_subtitles": false
+ },
+ "39c3-die-kanguru-rebellion-digital-independence-day": {
+  "title": "Die Känguru-Rebellion: Digital Independence Day",
+  "subtitle": "",
+  "persons": [
+   "Marc-Uwe Kling",
+   "Linus Neumann"
+  ],
+  "seconds": 3408,
+  "language": "deu",
+  "date": "2025-12-27",
+  "audio_languages": [
+   "deu",
+   "eng",
+   "spa"
+  ],
+  "has_subtitles": true
+ },
+ "39c3-cuii-wie-konzerne-heimlich-webseiten-in-deutschland-sperren": {
+  "title": "CUII: Wie Konzerne heimlich Webseiten in Deutschland sperren",
+  "subtitle": "",
+  "persons": [
+   "Lina Lastname",
+   "Elias Zeidler (Northernside)"
+  ],
+  "seconds": 2422,
+  "language": "deu",
+  "date": "2025-12-30",
+  "audio_languages": [
+   "deu",
+   "eng",
+   "por"
+  ],
+  "has_subtitles": true
+ },
+ "39c3-chaos-macht-kuche": {
+  "title": "Chaos macht Küche",
+  "subtitle": "",
+  "persons": [
+   "Ingwer Andersen"
+  ],
+  "seconds": 2383,
+  "language": "deu",
+  "date": "2025-12-27",
+  "audio_languages": [
+   "deu",
+   "eng"
+  ],
+  "has_subtitles": true
+ },
+ "38c3-wir-wissen-wo-dein-auto-steht-volksdaten-von-volkswagen": {
+  "title": "Wir wissen wo dein Auto steht",
+  "subtitle": "Volksdaten von Volkswagen",
+  "persons": [
+   "Michael Kreil",
+   "Flüpke"
+  ],
+  "seconds": 2326,
+  "language": "deu",
+  "date": "2024-12-27",
+  "audio_languages": [
+   "deu",
+   "eng",
+   "fra"
+  ],
+  "has_subtitles": true
+ },
+ "38c3-radiomining-playlist-scraping-und-analyse": {
+  "title": "RadioMining - Playlist-Scraping und Analyse",
+  "subtitle": "",
+  "persons": [
+   "Stefan Magerstedt"
+  ],
+  "seconds": 3221,
+  "language": "deu",
+  "date": "2024-12-28",
+  "audio_languages": [
+   "deu",
+   "eng"
+  ],
+  "has_subtitles": true
+ },
+ "38c3-transitous-offener-routingdienst-fr-ffentliche-verkehrsmittel": {
+  "title": "Transitous - offener Routingdienst für öffentliche Verkehrsmittel",
+  "subtitle": "",
+  "persons": [
+   "Jonah Brüchert"
+  ],
+  "seconds": 2530,
+  "language": "deu",
+  "date": "2024-12-28",
+  "audio_languages": [
+   "deu"
+  ],
+  "has_subtitles": false
+ },
+ "38c3-erpressung-aus-dem-internet-auf-den-spuren-der-cybermafia": {
+  "title": "Erpressung aus dem Internet - auf den Spuren der Cybermafia",
+  "subtitle": "",
+  "persons": [
+   "Svea Eckert",
+   "Ciljeta Bajrami"
+  ],
+  "seconds": 2264,
+  "language": "deu",
+  "date": "2024-12-28",
+  "audio_languages": [
+   "deu",
+   "eng"
+  ],
+  "has_subtitles": true
+ },
+ "38c3-wie-fliegt-man-eigentlich-flugzeuge": {
+  "title": "Wie fliegt man eigentlich Flugzeuge?",
+  "subtitle": "",
+  "persons": [
+   "Christian Lölkes",
+   "kleinsophie"
+  ],
+  "seconds": 2411,
+  "language": "deu",
+  "date": "2024-12-28",
+  "audio_languages": [
+   "deu",
+   "eng",
+   "fra"
+  ],
+  "has_subtitles": true
+ },
+ "38c3-natrlich-bin-ich-18-altersprfungen-im-netz-aus-datenschutzperspektive": {
+  "title": "\"Natürlich bin ich 18!\" - Altersprüfungen im Netz aus Datenschutzperspektive",
+  "subtitle": "",
+  "persons": [
+   "Aline Sylla",
+   "Carsten Adrian"
+  ],
+  "seconds": 2337,
+  "language": "deu",
+  "date": "2024-12-27",
+  "audio_languages": [
+   "deu",
+   "eng"
+  ],
+  "has_subtitles": true
+ },
+ "38c3-knste-hacken": {
+  "title": "Knäste hacken",
+  "subtitle": "",
+  "persons": [
+   "Lilith Wittmann"
+  ],
+  "seconds": 2344,
+  "language": "deu",
+  "date": "2024-12-29",
+  "audio_languages": [
+   "deu",
+   "eng"
+  ],
+  "has_subtitles": true
+ },
+ "38c3-wie-man-auch-mit-foss-katastrophen-warnungen-bekommt": {
+  "title": "Wie man auch mit FOSS Katastrophen-Warnungen bekommt",
+  "subtitle": "",
+  "persons": [
+   "Nucleus",
+   "Volker Krause"
+  ],
+  "seconds": 2294,
+  "language": "deu",
+  "date": "2024-12-30",
+  "audio_languages": [
+   "deu",
+   "eng"
+  ],
+  "has_subtitles": false
+ },
+ "38c3-binda-die-flexible-anwesenheitserfassung-fr-schulen": {
+  "title": "BinDa, die flexible Anwesenheitserfassung für Schulen",
+  "subtitle": "",
+  "persons": [
+   "derMicha"
+  ],
+  "seconds": 2255,
+  "language": "deu",
+  "date": "2024-12-27",
+  "audio_languages": [
+   "deu"
+  ],
+  "has_subtitles": false
+ },
+ "38c3-der-mythos-der-gezielten-ttung-zur-verantwortung-von-ki-gesttzten-zielsystemen-am-beispiel-lavender": {
+  "title": "Der Mythos der „gezielten Tötung”. Zur Verantwortung von KI-gestützten Zielsystemen am Beispiel „Lavender“",
+  "subtitle": "",
+  "persons": [
+   "Rainer Rehak"
+  ],
+  "seconds": 2810,
+  "language": "deu",
+  "date": "2024-12-28",
+  "audio_languages": [
+   "deu",
+   "eng"
+  ],
+  "has_subtitles": false
+ }
+}

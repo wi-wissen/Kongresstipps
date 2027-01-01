@@ -1,179 +1,179 @@
-# Die Auswahl. Alles hier darf direkt geändert werden, danach: python3 werkzeug/bauen.py
-# slug:   Ende der Adresse auf media.ccc.de/v/..., wird auch hier zur Adresse
-# text:   Beschreibung für Schüler:innen
-# thema:  Hacking, Gesellschaft, Datenanalyse oder leer
-# stufe:  1 Einstieg, 2 Fortgeschritten, 3 Expert:innen oder leer
-# start:  Sekunde, ab der das Video beginnt (optional)
-# box:    art = warnung | inhalt | tipp (stehen vor dem Video) oder einordnung (steht danach)
+# The selection. Edit freely, then run: python3 tools/build.py
+# slug:   end of the address on media.ccc.de/v/..., also used as the address here
+# text:   description for students (German)
+# topic:  Hacking, Gesellschaft, Datenanalyse or empty
+# level:  1 Einstieg, 2 Fortgeschritten, 3 Expert:innen or empty
+# start:  second at which the video starts (optional)
+# box:    kind = warning | content | tip (shown above the video) or context (shown below)
 
 - slug: 40c3-4034-ooops-they-did-it-again
-  thema: Hacking
-  stufe: 1
+  topic: Hacking
+  level: 1
   text: Manche Webseiten verdienen Geld mit sexualisierter Gewalt. Der Vortrag zeigt, welche Technik dahintersteckt, wer davon profitiert und was man tun kann, wenn man so etwas aufdeckt.
   box:
-    - art: inhalt
-      titel: Inhaltswarnung der Vortragenden
+    - kind: content
+      title: Inhaltswarnung der Vortragenden
       text: Es geht um verletzte Privatsphäre, Ausbeutung und intime Aufnahmen, die ohne Zustimmung verbreitet wurden. Das kann belasten. Explizite Bilder oder Bilder von Betroffenen werden nicht gezeigt. Du kannst jederzeit abbrechen.
 - slug: 40c3-3278-zwei-beine-viel-hype-humanoide-roboter-zwischen-fuballplatz-und-fabrikhalle
-  thema:
-  stufe: 1
+  topic:
+  level: 1
   text: Ein Gabelstapler hebt mehr als wir, ein Auto ist schneller. Warum bauen trotzdem gerade alle Roboter, die aussehen wie Menschen? Zwei Entwickler erzählen, was schon klappt und woran es noch scheitert.
 - slug: 40c3-3560-responsible-hacking-vom-unfreiwilligen-kanzlei-backup-zum-responsible-disclosure
-  thema:
-  stufe: 1
+  topic:
+  level: 1
   text: Eigentlich wollten sie nur beim Backup helfen. Dann fanden sie die Daten von 150 Anwaltskanzleien offen im Netz. Was macht man, wenn man zufällig so eine Lücke entdeckt?
 - slug: 40c3-3107-we-built-a-wheelchair-out-of-scraps-and-spite
-  thema: Gesellschaft
-  stufe: 1
+  topic: Gesellschaft
+  level: 1
   text: Die Krankenversicherung macht Ärger, die Reparatur dauert Monate. Also baut ein Freundeskreis den Rollstuhl selbst, aus Holzresten. Mit allen Fehlversuchen und Tipps zum Nachbauen.
 - slug: 40c3-3529-bikesharing-selber-hacken-der-esel-lauft
-  thema:
-  stufe: 1
+  topic:
+  level: 1
   text: In Aachen kann man sich „Esel“ leihen. Das sind alte Fahrräder, die ein Verein repariert und verleiht, mit selbst geschriebener Software. Es geht um Technik, Diebstähle und ein Rad, das plötzlich in Köln war.
 - slug: 40c3-3830-ausweis-bitte
-  thema: Hacking
-  stufe:
+  topic: Hacking
+  level:
   text: Bald soll der Ausweis auf dem Handy liegen. Der Vortrag baut so eine App nach und zeigt, wie jemand damit in deinem Namen ein Konto eröffnen oder einen Kredit beantragen könnte.
 - slug: 40c3-3391-blind-date-mit-dem-texteditor
-  thema: Gesellschaft
-  stufe: 1
+  topic: Gesellschaft
+  level: 1
   text: Wie programmiert man, wenn man kaum etwas sieht? Ein Softwareentwickler zeigt es live. Du hörst, wie sein Computer ihm alles vorliest, und siehst, wie er ohne Maus arbeitet.
 - slug: 40c3-2607-an-open-book-the-security-of-the-amazon-kindle
-  thema:
-  stufe: 2
+  topic:
+  level: 2
   text: Auf dem E-Book-Reader Kindle darf man nur, was Amazon erlaubt. Eine Gruppe hat die Sperren immer wieder umgangen, auf rund einer Million Geräten. Hier erklärt sie ihre Tricks.
 - slug: 40c3-3306-der-roller-der-uns-versprochen-wurde
-  thema:
-  stufe: 3
+  topic:
+  level: 3
   text: Der Hersteller eines E-Rollers geht pleite und schaltet die Server ab. Die Besitzer:innen nehmen den Roller auseinander und schreiben eigene Software dafür, vom Navi bis zur Handy-App.
 - slug: 40c3-3381-key-knowledge-for-model-citizens-lockpicking
-  thema: Hacking
-  stufe: 1
+  topic: Hacking
+  level: 1
   start: 1317
   text: Wie funktioniert ein Schloss, und wie bekommt man es ohne passenden Schlüssel auf? Von einfachen Werkzeugen bis zum 3D-Drucker, mit vielen Nahaufnahmen.
 - slug: 40c3-3374-privacy-for-sale
-  thema:
-  stufe: 3
+  topic:
+  level: 3
   text: Viele Apps werben damit, dass niemand deine Daten lesen kann. Jemand will weg von Google, prüft die Alternativen genau und findet überall Lücken. Was ist das Versprechen wirklich wert?
 - slug: 40c3-2897-netflix-on-the-autobahn
-  thema: Hacking
-  stufe: 1
+  topic: Hacking
+  level: 1
   text: Ein 22 Jahre altes Auto bekommt ein günstiges Android-Radio aus China. Im Gerät stecken Dutzende geheime Menüs. Was kann man damit anstellen, und wird man dabei ausspioniert?
 - slug: 40c3-3674-kleines-budget-groes-kino-praxis-hacks-fur-unabhangige-kinos
-  thema: Gesellschaft
-  stufe: 1
+  topic: Gesellschaft
+  level: 1
   text: Ein kleines Kino in Berlin wird von Freiwilligen betrieben, mit wenig Geld und wenig Zeit. Sie zeigen, welche Technik ihnen Arbeit abnimmt und wo sie lieber darauf verzichten.
 - slug: 40c3-3163-es-liegt-was-in-der-luft-zu-den-datenspuren-smarter-rauchmelder
-  thema: Gesellschaft
-  stufe: 1
+  topic: Gesellschaft
+  level: 1
   text: Neue Rauchmelder messen auch Temperatur und Luftfeuchtigkeit. Kann man daran ablesen, ob du zu Hause bist oder gerade duschst? Zwei Leute haben es in drei Wohnungen ausprobiert.
 - slug: 40c3-2678-russische-drohnen-zerlegen-fur-anfanger
-  thema: Gesellschaft
-  stufe: 1
+  topic: Gesellschaft
+  level: 1
   text: Ein Museum in Berlin sammelt Drohnen aus dem Krieg in der Ukraine. Was steckt drin? Manche Technik ist aus den 1960er-Jahren, manche wirkt wie aus einem Science-Fiction-Film.
   box:
-    - art: warnung
-      titel: Auf keinen Fall nachmachen
+    - kind: warning
+      title: Auf keinen Fall nachmachen
       text: "Im Vortrag klingt das oft locker. Es ist aber lebensgefährlich: Am Ende geht es kurz darum, wie viele Kollegen dabei schon gestorben sind. Wenn du Munition, eine Bombe oder Teile davon findest: nicht anfassen, Abstand halten und sofort den Notruf 110 oder 112 wählen."
 - slug: 40c3-3918-dein-auto-dein-recht-auf-reparatur-und-privatsphare
-  thema: Hacking
-  stufe: 2
+  topic: Hacking
+  level: 2
   text: Ein Elektroauto für 40.000 Euro fährt nicht mehr, und die Firma dahinter ist verschwunden. Also wird das Auto erforscht, bis es eine Reparaturanleitung und ein eigenes Diagnosegerät gibt.
 - slug: 40c3-3662-hack-the-flush-warum-wir-unser-sanitarsystem-neu-programmieren-mussen
-  thema: Gesellschaft
-  stufe: 1
+  topic: Gesellschaft
+  level: 1
   text: Wir spülen jeden Tag mit Trinkwasser und reinigen es danach wieder mit viel Aufwand. Geht das auch anders? Der Vortrag folgt dem Weg vom Klo bis zur Kläranlage und zeigt neue Ideen.
   box:
-    - art: tipp
-      titel: Vielleicht nicht beim Essen
+    - kind: tip
+      title: Vielleicht nicht beim Essen
       text: Es geht um Toiletten und alles, was darin landet, ziemlich anschaulich. Iss lieber vorher auf. Spannend ist es trotzdem.
 
 - slug: 39c3-what-makes-bike-sharing-work-insights-from-43-million-kilometers-of-european-cycling-data
-  thema: Datenanalyse
-  stufe:
+  topic: Datenanalyse
+  level:
   text: Drei Leute haben Millionen Fahrten mit Leihrädern aus 268 Städten ausgewertet. Die Daten standen offen im Netz. Warum klappt Bikesharing in manchen Städten gut und in anderen nicht?
 - slug: 39c3-verlorene-domains-offene-turen-was-alte-behordendomains-verraten
-  thema: Hacking
-  stufe:
+  topic: Hacking
+  level:
   text: Behörden ändern ihre Internetadressen und vergessen die alten. Was passiert, wenn jemand sie einfach kauft? Plötzlich kamen Anfragen von Computern der Bundesregierung an.
 - slug: 39c3-watch-your-kids-inside-a-children-s-smartwatch
-  thema: Hacking
-  stufe:
+  topic: Hacking
+  level:
   text: Smartwatches für Kinder sollen sicher sein, und Eltern sehen immer, wo ihr Kind ist. Bei einem beliebten Modell konnten aber auch Fremde Nachrichten lesen und die Uhr übernehmen.
 - slug: 39c3-all-my-deutschlandtickets-gone-fraud-at-an-industrial-scale
-  thema: Hacking
-  stufe:
+  topic: Hacking
+  level:
   text: Beim Deutschlandticket musste alles schnell gehen. Das haben Betrüger ausgenutzt, der Schaden liegt bei Hunderten Millionen Euro. Wie konnte das passieren, und was muss besser werden?
 - slug: 39c3-set-top-box-hacking-freeing-the-freebox
-  thema: Hacking
-  stufe:
+  topic: Hacking
+  level:
   text: Eine Fernsehbox aus Frankreich von 2006 soll eigene Programme ausführen. Schritt für Schritt, vom Aufschrauben bis zur vollen Kontrolle. Sehr technisch.
 - slug: 39c3-teckids-eine-verstehbare-digitale-welt
-  thema: Gesellschaft
-  stufe:
+  topic: Gesellschaft
+  level:
   text: Bei Teckids machen Kinder, Jugendliche und Erwachsene gemeinsam Technik und Politik. Ihr Ziel ist, dass alle verstehen und mitbestimmen können, was ihre Geräte tun.
 - slug: 39c3-verschlusselung-brechen-durch-physischen-zugriff-smartphone-beschlagnahme-durch-polizei
-  thema: Gesellschaft
-  stufe:
+  topic: Gesellschaft
+  level:
   text: Die Polizei kann Handys mitnehmen und auslesen, manchmal schon bei kleineren Vorwürfen. Wie funktioniert das technisch? Und ist es überhaupt erlaubt?
 - slug: 39c3-digitale-inklusion-wie-wir-digitale-barrierefreiheit-fur-alle-erreichen-konnen
-  thema: Gesellschaft
-  stufe:
+  topic: Gesellschaft
+  level:
   text: Viele Webseiten und Apps sind für Menschen mit Behinderung kaum benutzbar. Drei Leute berichten, eine davon steuert ihren Sprachcomputer mit den Augen. Was müsste sich ändern?
 - slug: 39c3-von-wegen-eisblumen-wie-man-mit-code-satelliten-und-schiffsexpeditionen-die-bunte-welt-des-arktischen-phytoplanktons-sichtbar-macht
-  thema: Gesellschaft
-  stufe:
+  topic: Gesellschaft
+  level:
   text: Im Meer der Arktis leben winzige, bunte Algen. Ohne sie gäbe es dort kaum Leben. Ein Forscher macht sie mit Satellitenbildern, Schiffsreisen und Supercomputern sichtbar.
 - slug: 39c3-die-kanguru-rebellion-digital-independence-day
-  thema: Gesellschaft
-  stufe:
+  topic: Gesellschaft
+  level:
   text: Marc-Uwe Kling liest neue Känguru-Geschichten vor. Danach geht es darum, wie man unabhängiger von den großen Tech-Konzernen wird.
 - slug: 39c3-cuii-wie-konzerne-heimlich-webseiten-in-deutschland-sperren
-  thema: Gesellschaft
-  stufe:
+  topic: Gesellschaft
+  level:
   text: Manche Webseiten sind in Deutschland gesperrt, ohne dass ein Gericht das entschieden hat. Zwei Leute haben die geheime Liste veröffentlicht und viele Fehler darin gefunden.
 - slug: 39c3-chaos-macht-kuche
-  thema: Gesellschaft
-  stufe:
+  topic: Gesellschaft
+  level:
   text: Wie kocht man für mehr als 75 Menschen, ohne dass es im Stress endet? Einkaufen, planen, kochen, aufräumen, erklärt für alle, die mal ein Fest oder Zeltlager versorgen wollen.
 
 - slug: 38c3-wir-wissen-wo-dein-auto-steht-volksdaten-von-volkswagen
-  thema: Datenanalyse
-  stufe:
+  topic: Datenanalyse
+  level:
   text: Von 800.000 E-Autos lag offen im Netz, wann sie wo geparkt haben. Daraus lässt sich ablesen, wer wo wohnt, arbeitet oder heimlich hinfährt. Warum sammelt ein Autohersteller so etwas?
 - slug: 38c3-radiomining-playlist-scraping-und-analyse
-  thema: Datenanalyse
-  stufe:
+  topic: Datenanalyse
+  level:
   text: Spielt das Radio wirklich immer dieselben Lieder? Jemand hat jahrelang die Playlisten von etwa 40 Sendern gespeichert und nachgerechnet. Auch zu „Last Christmas“.
 - slug: 38c3-transitous-offener-routingdienst-fr-ffentliche-verkehrsmittel
-  thema: Datenanalyse
-  stufe:
+  topic: Datenanalyse
+  level:
   text: Jeder Verkehrsbetrieb hat seine eigene App und seine eigenen Daten. Freiwillige bauen aus offenen Fahrplänen eine Verbindungssuche, die über Stadt- und Landesgrenzen hinweg klappt.
 - slug: 38c3-erpressung-aus-dem-internet-auf-den-spuren-der-cybermafia
-  thema: Gesellschaft
-  stufe:
+  topic: Gesellschaft
+  level:
   text: Erst ein Flirt im Netz, dann wird man mit Nacktbildern erpresst. Der Vortrag erzählt von Betroffenen und verfolgt die Spur der Täter:innen bis nach Asien.
 - slug: 38c3-wie-fliegt-man-eigentlich-flugzeuge
-  thema: Gesellschaft
-  stufe:
+  topic: Gesellschaft
+  level:
   text: Hat ein Flugzeug einen Zündschlüssel? Kann man einfach einsteigen und losfliegen? Ein Flug von Frankfurt nach Mumbai, erklärt wie bei der „Sendung mit der Maus“, nur genauer.
 - slug: 38c3-natrlich-bin-ich-18-altersprfungen-im-netz-aus-datenschutzperspektive
-  thema:
-  stufe:
+  topic:
+  level:
   text: „Bist du schon 18?“ Immer mehr Webseiten wollen das wirklich wissen. Wie können sie dein Alter prüfen, und was erfahren sie dabei noch über dich?
 - slug: 38c3-knste-hacken
-  thema:
-  stufe:
+  topic:
+  level:
   text: Über 40.000 Menschen sitzen in Deutschland im Gefängnis, fast ohne Internet. Der Vortrag schaut sich die Computersysteme dort an und findet Datenlecks.
 - slug: 38c3-wie-man-auch-mit-foss-katastrophen-warnungen-bekommt
-  thema:
-  stufe:
+  topic:
+  level:
   text: Warn-Apps können bei Hochwasser oder Sturm Leben retten. Es gibt sie aber nur für Handys mit Google oder Apple. Freiwillige bauen eine freie Lösung für alle anderen.
 - slug: 38c3-binda-die-flexible-anwesenheitserfassung-fr-schulen
-  thema:
-  stufe:
+  topic:
+  level:
   text: Wer ist da, wer fehlt? Zusammen mit vier Schulen ist dafür ein freies Programm entstanden. So läuft es ab, wenn Schüler:innen und Lehrkräfte bei Software mitreden.
 - slug: 38c3-der-mythos-der-gezielten-ttung-zur-verantwortung-von-ki-gesttzten-zielsystemen-am-beispiel-lavender
-  thema:
-  stufe:
+  topic:
+  level:
   text: Im Gaza-Krieg schlägt ein KI-System der israelischen Armee Menschen als Ziele vor. Wer ist verantwortlich, wenn eine Maschine auswählt? Die Vortragenden sehen das sehr kritisch.

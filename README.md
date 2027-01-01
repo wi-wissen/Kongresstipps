@@ -10,10 +10,10 @@ Danach die Seiten neu bauen:
 
 ```bash
 pip install pyyaml pillow
-python3 werkzeug/bauen.py
+python3 tools/build.py
 ```
 
-Die HTML-Dateien in `docs/` werden dabei überschrieben, also nicht von Hand ändern. Aussehen: `docs/stil.css`.
+Die HTML-Dateien in `docs/` werden dabei überschrieben, also nicht von Hand ändern. Aussehen: `docs/style.css`.
 
 ## GitHub Pages
 
