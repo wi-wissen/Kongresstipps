@@ -2,7 +2,7 @@
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 
   // Filter und Suche
-  const knoepfe = $$(".filter button"), zeilen = $$(".liste li"), suche = $("#suche"), Z = {};
+  const knoepfe = $$(".filter button"), listen = $$(".filter select"), zeilen = $$(".liste li"), suche = $("#suche"), Z = {};
   const filtern = () => {
     const w = (suche?.value || "").toLowerCase().split(/\s+/);
     let n = 0;
@@ -11,10 +11,12 @@
       z.hidden = !ja; n += ja;
     }
     for (const b of knoepfe) b.setAttribute("aria-pressed", Z[b.dataset.g] === b.dataset.w);
+    for (const s of listen) { s.value = Z[s.dataset.g] || ""; s.classList.toggle("an", !!s.value); }
     $("#anzahl").textContent = n === 1 ? "1 Video" : n + " Videos";
     $("#leeren").hidden = n === zeilen.length; $("#nichts").hidden = n > 0;
   };
   for (const b of knoepfe) b.onclick = () => { const { g, w } = b.dataset; Z[g] = Z[g] === w ? "" : w; filtern(); };
+  for (const s of listen) s.onchange = () => { Z[s.dataset.g] = s.value; filtern(); };
   if (suche) suche.oninput = filtern;
   if ($("#leeren")) $("#leeren").onclick = () => { for (const g in Z) Z[g] = ""; if (suche) suche.value = ""; filtern(); };
 

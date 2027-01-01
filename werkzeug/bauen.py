@@ -63,7 +63,7 @@ def seite(datei, titel, koerper, k="", beschreibung=""):
 </head>
 <body data-c="{k}">
 <header class="band top"><a class="marke" href="./">{NAME}</a>
-<nav aria-label="Hauptmenü">{"".join(nav(x, KON[x][0]) for x in KON)}{nav("alle", "Alle Videos")}{nav("anleitung", "So schaust du")}</nav></header>
+<nav aria-label="Hauptmenü">{"".join(nav(x, KON[x][0]) for x in KON)}{nav("alle", "Alle<span> Videos</span>")}{nav("anleitung", "So schaust du")}</nav></header>
 <main>
 {koerper}
 </main>
@@ -93,7 +93,8 @@ def zeile(v, mit_kongress=False):
 def chips(g, name, werte, liste):
     zahl = {w: sum(1 for v in liste if str(v["k"] if g == "kongress" else v[g] or "") == str(w)) for w, _ in werte}
     knoepfe = "".join(f'<button data-g="{g}" data-w="{w}" aria-pressed="false">{t}</button>' for w, t in werte if zahl[w])
-    return f'<div class="reihe" role="group" aria-label="{name}"><span>{name}</span>{knoepfe}</div>' if sum(1 for n in zahl.values() if n) else ""
+    wahl = "".join(f'<option value="{w}">{t}</option>' for w, t in werte if zahl[w])
+    return f'<div class="reihe" role="group" aria-label="{name}"><span>{name}</span>{knoepfe}<select data-g="{g}" aria-label="{name}"><option value="">{name}</option>{wahl}</select></div>' if sum(1 for n in zahl.values() if n) else ""
 
 def liste(L, alle=False):
     f = (chips("kongress", "Kongress", [(k, KON[k][0]) for k in KON], L) if alle else "") \
