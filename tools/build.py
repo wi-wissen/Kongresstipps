@@ -1,7 +1,7 @@
 """Builds the static pages in docs/ from videos.yaml. Usage: python3 tools/build.py (needs PyYAML and Pillow)
 A video's address is its media.ccc.de slug.
 New videos: title, speakers, length and still come from api.media.ccc.de (cached in metadata.json)."""
-import html, json, pathlib, urllib.request, yaml
+import html, io, json, pathlib, urllib.request, yaml
 from PIL import Image
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -26,7 +26,8 @@ metadata = json.loads(cache.read_text()) if cache.exists() else {}
 def fetch_metadata(slug):
     with urllib.request.urlopen(f"https://api.media.ccc.de/public/events/{slug}", timeout=40) as r:
         d = json.load(r)
-    urllib.request.urlretrieve(d["poster_url"], SITE / "img" / f"{slug}.jpg")
+    with urllib.request.urlopen(d["poster_url"], timeout=40) as r:
+        Image.open(io.BytesIO(r.read())).resize((640, 360), Image.LANCZOS).save(SITE / "img/small" / f"{slug}.jpg", quality=88, optimize=True)
     rec = d["recordings"]
     return {"title": d["title"], "subtitle": d["subtitle"] or "", "persons": d["persons"], "seconds": d["length"],
             "language": d["original_language"], "date": d["date"][:10],
@@ -37,9 +38,6 @@ for v in videos:
         metadata[v["slug"]] = fetch_metadata(v["slug"])
     v.update(metadata[v["slug"]])
     v["congress"] = v["slug"].split("-")[0]
-    thumb = SITE / "img/small" / f"{v['slug']}.jpg"
-    if not thumb.exists():
-        Image.open(SITE / "img" / thumb.name).resize((640, 360), Image.LANCZOS).save(thumb, quality=88, optimize=True)
     v["minutes"] = round(v["seconds"] / 60)
     v["url"] = "https://media.ccc.de/v/" + v["slug"]
 cache.write_text(json.dumps(metadata, ensure_ascii=False, indent=1))
@@ -69,7 +67,7 @@ def write_page(filename, title, body, k="", description=""):
 </main>
 <footer class="band">
 <p><b>Kein Angebot des CCC.</b> Diese Seite ist eine persönliche, unabhängige Auswahl für den Informatikunterricht. Sie gehört nicht zum Chaos Computer Club oder zum Kongress. {style_note}Logos und Gestaltung dienen nur dazu, die Vorträge zuzuordnen.</p>
-<p>Vorträge und Standbilder: <a href="https://media.ccc.de/">media.ccc.de</a>, Lizenz <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a>, Namen stehen beim Video. Ein Video wird erst geladen, wenn du auf Abspielen klickst.</p>
+<p>Vorträge und Standbilder: <a href="https://media.ccc.de/">media.ccc.de</a>, Lizenz <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a>, Namen stehen beim Video. Die Videos sind direkt von dort eingebunden.</p>
 </footer>
 <script src="page.js"></script>
 </body>
@@ -144,16 +142,15 @@ write_page("all.html", "Alle Videos", f'<section class="band"><h1>Alle Videos</h
 for v in videos:
     n = CONGRESSES[v["congress"]][0]
     t = v.get("start")
-    start_label = f" ab {t // 60}:{t % 60:02d}" if t else ""
     hash_ = f"#t={t}" if t else ""
     more = [x for x in videos if x is not v and x["congress"] == v["congress"]]
     more = sorted(more, key=lambda x: (x["topic"] != v["topic"], x["level"] != v["level"]))[:3]
-    facts = [("Von", ", ".join(v["persons"])), ("Länge", f"{v['minutes']} Minuten"), ("Gesprochen", LANGUAGES[v["language"]] + (", im Player auf Deutsch umschaltbar" if v["language"] != "deu" and "deu" in v["audio_languages"] else "")),
+    facts = [("Von", ", ".join(v["persons"])), ("Länge", f"{v['minutes']} Minuten"), ("Start", f"bei {t // 60}:{t % 60:02d}" if t else ""), ("Gesprochen", LANGUAGES[v["language"]] + (", im Player auf Deutsch umschaltbar" if v["language"] != "deu" and "deu" in v["audio_languages"] else "")),
               ("Stufe", LEVELS.get(v["level"])), ("Thema", v["topic"])]
     write_page(f"{v['slug']}.html", v["title"], f"""<article class="band video"><div class="center"><a class="back" href="{v['congress']}">Alle Videos vom {n}</a>
 <h1>{e(v['title'])}</h1>{f'<p class="subtitle">{e(v["subtitle"])}</p>' if v["subtitle"] else ""}<p class="lead">{e(v['text'])}</p>
 {boxes(v, ("warning", "content", "tip"))}</div>
-<div class="player" data-src="{v['url']}/oembed{hash_}" data-title="{e(v['title'])}"><img src="img/{v['slug']}.jpg" alt=""><a class="play" href="{v['url']}{hash_}">Abspielen{start_label}</a></div>
+<iframe class="player" src="{v['url']}/oembed{hash_}" title="{e(v['title'])}" allow="fullscreen" allowfullscreen></iframe>
 <div class="center below"><div><p><a href="guide">So springst du zu den spannenden Stellen</a></p>
 <p><a href="{v['url']}{hash_}">Auf media.ccc.de ansehen</a></p></div>
 <dl>{"".join(f"<dt>{a}</dt><dd>{e(b)}</dd>" for a, b in facts if b)}</dl></div>

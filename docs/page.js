@@ -24,15 +24,6 @@
   if (search) search.oninput = applyFilters;
   if ($("#reset")) $("#reset").onclick = () => { for (const key in active) active[key] = ""; if (search) search.value = ""; applyFilters(); };
 
-  // Load the player only after a click
-  const player = $(".player");
-  if (player) $(".play").onclick = event => {
-    event.preventDefault();
-    const frame = document.createElement("iframe");
-    frame.src = player.dataset.src; frame.title = player.dataset.title; frame.allow = "fullscreen; autoplay"; frame.allowFullscreen = true;
-    player.replaceChildren(frame);
-  };
-
   // Annotated timeline strip in the guide
   const pins = $$(".pins button"), stops = $$(".stops li");
   const select = i => {

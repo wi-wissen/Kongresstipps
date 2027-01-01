@@ -57,7 +57,7 @@
   text: Viele Apps werben damit, dass niemand deine Daten lesen kann. Jemand will weg von Google, prüft die Alternativen genau und findet überall Lücken. Was ist das Versprechen wirklich wert?
 - slug: 40c3-2897-netflix-on-the-autobahn
   topic: Hacking
-  level: 1
+  level: 2
   text: Ein 22 Jahre altes Auto bekommt ein günstiges Android-Radio aus China. Im Gerät stecken Dutzende geheime Menüs. Was kann man damit anstellen, und wird man dabei ausspioniert?
 - slug: 40c3-3674-kleines-budget-groes-kino-praxis-hacks-fur-unabhangige-kinos
   topic: Gesellschaft
@@ -77,7 +77,7 @@
       text: "Im Vortrag klingt das oft locker. Es ist aber lebensgefährlich: Am Ende geht es kurz darum, wie viele Kollegen dabei schon gestorben sind. Wenn du Munition, eine Bombe oder Teile davon findest: nicht anfassen, Abstand halten und sofort den Notruf 110 oder 112 wählen."
 - slug: 40c3-3918-dein-auto-dein-recht-auf-reparatur-und-privatsphare
   topic: Hacking
-  level: 2
+  level: 3
   text: Ein Elektroauto für 40.000 Euro fährt nicht mehr, und die Firma dahinter ist verschwunden. Also wird das Auto erforscht, bis es eine Reparaturanleitung und ein eigenes Diagnosegerät gibt.
 - slug: 40c3-3662-hack-the-flush-warum-wir-unser-sanitarsystem-neu-programmieren-mussen
   topic: Gesellschaft
